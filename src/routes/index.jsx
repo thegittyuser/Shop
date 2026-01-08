@@ -1,10 +1,5 @@
 import Header from "../components/Header";
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  useNavigate,
-} from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Shop from "../pages/Shop";
 import Cart from "../pages/Cart";
 import Checkout from "../pages/Checkout";
@@ -22,7 +17,10 @@ function AppRoutes() {
         <Routes>
           <Route path="/" element={<Shop addToCart={addToCart} />}></Route>
           <Route path="/cart" element={<Cart cartItems={cartItems} />}></Route>
-          <Route path="/checkout" element={<Checkout />}></Route>
+          <Route
+            path="/checkout"
+            element={<Checkout cartItems={cartItems} />}
+          ></Route>
         </Routes>
       </Router>
     </>

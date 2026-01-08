@@ -17,7 +17,7 @@ function Shop({ addToCart }) {
         flexWrap: "wrap",
         gap: "25px",
         justifyContent: "center",
-        backgroundColor: "bisque",
+        // backgroundColor: "bisque",
         padding: "30px",
       }}
     >

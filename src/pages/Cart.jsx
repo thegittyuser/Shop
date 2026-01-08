@@ -7,13 +7,13 @@ function Cart({ cartItems }) {
           flexWrap: "wrap",
           gap: "25px",
           justifyContent: "center",
-          backgroundColor: "bisque",
+          // backgroundColor: "bisque",
           padding: "30px",
         }}
       >
-        {cartItems.map((item) => (
+        {cartItems.map((item, index) => (
           <div
-            key={item.id}
+            key={index}
             style={{
               width: "300px",
               height: "320px",
